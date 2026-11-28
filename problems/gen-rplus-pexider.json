@@ -80,8 +80,9 @@
    "g",
    "h"
   ],
-  "status": "open",
-  "notes": "template=rplus-pexider"
+  "status": "conjecture",
+  "notes": "template=rplus-pexider",
+  "lemma": "C009-rplus-additive-pexider.md"
  },
  {
   "id": "G-rplus-pexider-850c69",

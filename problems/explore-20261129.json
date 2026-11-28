@@ -3,29 +3,31 @@
   "id": "X1129a",
   "eq": "f(2*f(x*y) + g(x)) == 3*y*f(x) + h(x)",
   "domain": "R",
-  "status": "open",
+  "status": "filtered",
   "notes": "L003 に定数 c=2, d=3 を入れたもの（L004 が L002 にしたのと同じ一般化）。f(x) = (d/c)x, h = (d/c)g を予想（平方根は出ないはず）。"
  },
  {
   "id": "X1129b",
   "eq": "f(f(x*y) + g(x)) == -y*f(x) + h(x)",
   "domain": "R",
-  "status": "open",
+  "status": "filtered",
   "notes": "X1129a で d/c = -1。L004 と違って f(x) = -x が残るはず。"
  },
  {
   "id": "X1129c",
   "eq": "f(x*x*y + g(x)) == x**4*f(y) + h(x)",
   "domain": "R",
-  "status": "open",
-  "notes": "L006 で拡大率を正の数 s = x^2 だけにしたもの（m(s) = s^2）。c の左右で係数の違う f(x) = a(x-c)^2 + b / d(x-c)^2 + b を予想。"
+  "status": "conjecture",
+  "notes": "L006 で拡大率を正の数 s = x^2 だけにしたもの（m(s) = s^2）。c の左右で係数の違う f(x) = a(x-c)^2 + b / d(x-c)^2 + b を予想。",
+  "lemma": "C008-positive-scale.md"
  },
  {
   "id": "X1129g",
   "eq": "f(x + x*y) == f(x)*h(y) + g(x)",
   "domain": "R+",
   "codomain": "R+",
-  "status": "open",
-  "notes": "L005 の右辺の和と積を入れ替えたもの。"
+  "status": "conjecture",
+  "notes": "L005 の右辺の和と積を入れ替えたもの。",
+  "lemma": "C010-rplus-monomial.md"
  }
 ]

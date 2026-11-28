@@ -132,8 +132,9 @@
    "g",
    "h"
   ],
-  "status": "open",
-  "notes": "template=weighted-shift"
+  "status": "conjecture",
+  "notes": "template=weighted-shift",
+  "lemma": "C008-positive-scale.md"
  },
  {
   "id": "G-weighted-shift-49d1c7",
