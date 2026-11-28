@@ -4,7 +4,7 @@
 
 | ID | 方程式 | 関数 | 結論 | 状態 | 依存 |
 |---|---|---|---|---|---|
-| L001 | f(xy + g(x)) = x f(y) + h(x)（x ≠ 0） | f, g, h: ℝ → ℝ | f(x) = ax + b | proved | — |
+| L001 | f(xy + g(x)) = x f(y) + h(x)（x ≠ 0） | f, g, h: ℝ → ℝ | f(x) = ax + b | reviewed | — |
 | L002 | f(f(x)f(y) + g(x)) = y f(x) + h(x) | f, g, h: ℝ → ℝ | f(x) = 0、f(x) = x + b、または f(x) = −x + b | proved | L004 |
 | L003 | f(f(xy) + g(x)) = y f(x) + h(x) | f, g, h: ℝ → ℝ | f(x) = 0 または f(x) = x | proved | — |
 | L004 | f(c f(x)f(y) + g(x)) = d y f(x) + h(x)（c, d ≠ 0） | f, g, h: ℝ → ℝ | d/c > 0 なら f(x) = 0 または f(x) = ax + b（a² = d/c）。d/c < 0 なら f(x) = 0 | proved | L001 |

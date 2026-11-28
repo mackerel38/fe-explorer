@@ -3,7 +3,7 @@
   "id": "P001",
   "eq": "f(x*y + g(x)) == x*f(y) + h(x)",
   "domain": "R",
-  "status": "proved",
+  "status": "reviewed",
   "lemma": "L001-shift-scale.md",
   "notes": "平行移動(x=1)と拡大(y の係数 x)から f はアフィン。g は任意。"
  },
