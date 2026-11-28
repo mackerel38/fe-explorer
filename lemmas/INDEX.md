@@ -8,7 +8,7 @@
 | L002 | f(f(x)f(y) + g(x)) = y f(x) + h(x) | f, g, h: ℝ → ℝ | f(x) = 0、f(x) = x + b、または f(x) = −x + b | reviewed | L004 |
 | L003 | f(f(xy) + g(x)) = y f(x) + h(x) | f, g, h: ℝ → ℝ | f(x) = 0 または f(x) = x | reviewed | — |
 | L004 | f(c f(x)f(y) + g(x)) = d y f(x) + h(x)（c, d ≠ 0） | f, g, h: ℝ → ℝ | d/c > 0 なら f(x) = 0 または f(x) = ax + b（a² = d/c）。d/c < 0 なら f(x) = 0 | reviewed | L001 |
-| L005 | f(x + xy) = f(x) + g(x)h(y) | f, g, h: ℝ⁺ → ℝ⁺ | f(x) = ax^k + b（a > 0、k > 0、b ≥ 0） | proved | — |
+| L005 | f(x + xy) = f(x) + g(x)h(y) | f, g, h: ℝ⁺ → ℝ⁺ | f(x) = ax^k + b（a > 0、k > 0、b ≥ 0） | reviewed | — |
 | L006 | f(xy + g(x)) = m(x) f(y) + h(x)（x ≠ 0） | f, g, h: ℝ → ℝ、m: ℝ \ {0} → ℝ は m(xy) = m(x)m(y) | f(x) = a·m̄(x − c) + b（m̄ は m に m̄(0) = 0 を加えた関数） | reviewed | K007 |
 | C007 | f(x + y g(x)) = f(x) + h(y) | f, g, h: ℝ⁺ → ℝ⁺ | 予想: f(x) = ax + b または f(x) = a log(x + s) + b | conjecture | — |
 
