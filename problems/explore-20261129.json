@@ -40,9 +40,9 @@
    "h",
    "i"
   ],
-  "status": "conjecture",
+  "status": "proved",
   "notes": "L001 の Pexider 化（右辺の f を h に）。x = 1 で h を消せば L001 に帰着するはず。",
-  "lemma": "C011-pexider-weighted-shift.md"
+  "lemma": "L011-pexider-weighted-shift.md"
  },
  {
   "id": "Y1129b",
@@ -54,9 +54,9 @@
    "h",
    "i"
   ],
-  "status": "conjecture",
+  "status": "proved",
   "notes": "L006（m = x^2）の Pexider 化。x = 1 で L006 に帰着するはず。",
-  "lemma": "C011-pexider-weighted-shift.md"
+  "lemma": "L011-pexider-weighted-shift.md"
  },
  {
   "id": "Y1129c",
