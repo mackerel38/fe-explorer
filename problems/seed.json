@@ -43,8 +43,8 @@
   "id": "P005",
   "eq": "f(x + x*y) == f(x) + g(x)*h(y)",
   "domain": "R+",
-  "status": "conjecture",
-  "notes": "予想: f = a t^k + b (a>0, k>0, b>=0) のみ。値域 R+ の正値性が病的解を消すはず。log 型は値域で排除。",
-  "lemma": "C005-rplus-pexider.md"
+  "status": "proved",
+  "notes": "L005: f = a x^k + b (a>0, k>0, b>=0)。g, h の正値性で f が単調になり病的解が消える。f の正値性で log 型と k<0 を除く。",
+  "lemma": "L005-rplus-pexider.md"
  }
 ]
