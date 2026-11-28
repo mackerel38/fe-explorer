@@ -7,12 +7,28 @@
 | L003 | f(f(xy) + g(x)) = y f(x) + h(x) | ℝ | f ≡ 0 か t | proved | — |
 | L004 | f(c f(x)f(y) + g(x)) = d y f(x) + h(x) | ℝ | a² = d/c のアフィン、または 0 | proved | L001 |
 | C005 | f(x + xy) = f(x) + g(x)h(y) | ℝ⁺→ℝ⁺ | 予想: a t^k + b | conjecture | — |
-| L006 | f(xy + g(x)) = m(x) f(y) + h(x)（m は固定、乗法的、m ≠ id） | ℝ | f = a·m̄(t − t₀) + b（例: a(t−t₀)²、1/(t−t₀) で t₀ では b）。f が定数でなければ g = t₀(1−x) | proved | —（L001 と同じ方法で直接証明。旧 L006） |
+| L006 | f(xy + g(x)) = m(x) f(y) + h(x)（m は固定、乗法的、m ≠ id） | ℝ | f = a·m̄(t − t₀) + b（例: a(t−t₀)²、1/(t−t₀) で t₀ では b）。f が定数でなければ g = t₀(1−x) | proved | なし（L001 と同じ方法。④は K005 と同じ議論） |
 | C007 | f(x + y g(x)) = f(x) + h(y) | ℝ⁺→ℝ⁺ | 予想: at + b か a log(t + s) + b | conjecture | — |
+
+## 既知の補題
+
+| ID | 方程式 | 定義域 | 結論 | 状態 | 依存 |
+|---|---|---|---|---|---|
+| K001 | f(x + y) = f(x) + f(y) | ℝ | f(qx) = q f(x)（q ∈ ℚ）。単調・1点で連続・区間で有界のどれかなら f(x) = cx | known | — |
+| K002 | f(x + y) = f(x)f(y)、f(xy) = f(x) + f(y)、f(xy) = f(x)f(y) | ℝ、ℝ⁺ | e^{A(x)}、A(log x)、e^{A(log x)}（単調か1点で連続なら e^{cx}、c log x、x^c） | known | K001 |
+| K003 | f((x + y)/2) = (f(x) + f(y))/2 | ℝ | f(x) = A(x) + b | known | K001 |
+| K004 | f(x + y) = g(x) + h(y) | ℝ | f = A + a + b、g = A + a、h = A + b | known | K001 |
+| K005 | f(x + y) = f(x) + f(y)、f(xy) = f(x)f(y) | ℝ | f ≡ 0 か f(x) = x | known | K001 |
+| K006 | f(x + y) + f(x − y) = 2f(x) + 2f(y) | ℝ | f(x) = B(x, x)（B は対称な双加法的関数）。連続なら cx² | known | K001 |
+| K007 | f(x + y) + f(x − y) = 2f(x)f(y)（f は連続） | ℝ | f ≡ 0、cos(ax)、cosh(ax) | known | — |
+
+A は加法的関数（K001）。
 
 ## 帰着の地図
 
 ```
+K001 ← K002, K003, K004, K005, K006
+K005 ～ L006 ④（同じ議論）
 L001 ← L004 ← L002
 L001 ～ L006（同じ方法。L006 は重み m ≠ id 版で、証明を m = id にすると L001 の証明になる）
 L003（独立: 固定点論法）

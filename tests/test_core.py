@@ -54,3 +54,18 @@ def test_rigidity_dims():
     assert rigidity_report(P["P001"], {"f": "2*t+1", "g": "sin(t)", "h": "2*sin(t)+1-t"})["target_dim"] == 2
     assert rigidity_report(P["P003"], {"f": "t", "g": "t**2+1", "h": "t**2+1"})["target_dim"] == 0
     assert rigidity_report(P["P005"], {"f": "t", "g": "t", "h": "t"})["target_dim"] == 3
+
+
+def test_build_site(tmp_path):
+    # 補題一覧サイトが作れて、公開しない節（ツールの証拠・レビュー記録など）や問題 ID が漏れていないこと
+    import subprocess
+    import sys
+    from pathlib import Path
+    root = Path(__file__).resolve().parent.parent
+    subprocess.run([sys.executable, str(root / "scripts" / "build_site.py"), "--out", str(tmp_path)],
+                   check=True, capture_output=True)
+    pages = sorted((tmp_path / "p").glob("*.html"))
+    assert (tmp_path / "index.html").exists() and {"K001.html", "L006.html"} <= {p.name for p in pages}
+    for f in [tmp_path / "index.html", *pages]:
+        t = f.read_text(encoding="utf-8")
+        assert not any(w in t for w in ("ツールの証拠", "レビュー記録", "rigidity", "finite", "G-weighted")), f.name
