@@ -1,0 +1,3 @@
+# python -m fe finite E1128c -p 11 --budget 50000000
+# status=ok seconds=137.1
+{"id": "E1128c", "p": 11, "complete": true, "verdict": "rigid-affine", "n_target": 10, "classes": {"affine": 10}, "exotic_examples": [], "nodes": 218865000, "method": "fast", "seconds": 136.9}

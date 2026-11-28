@@ -1,0 +1,3 @@
+# python -m fe finite X1129b -p 11 --budget 50000000
+# status=ok seconds=7727.7
+{"id": "X1129b", "p": 11, "complete": false, "verdict": "budget-exceeded", "n_target": 0, "classes": {}, "exotic_examples": [], "nodes": 10000000010, "method": "fast", "seconds": 7727.55}
