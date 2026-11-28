@@ -44,7 +44,7 @@
   "eq": "f(x + x*y) == f(x) + g(x)*h(y)",
   "domain": "R+",
   "status": "reviewed",
-  "notes": "L005: f = a x^k + b (a>0, k>0, b>=0)。h の正値性で H と log E が一方の符号の加法的関数になり病的解が消える。g, h の正値性で f は単調（ak > 0）。f の正値性で log 型と k<0 を除き、b >= 0 を出す。",
+  "notes": "L005: f = a x^b + c, g = d x^b, h = (a/d)((1+x)^b - 1) (a, b, d > 0, c >= 0)。h の正値性で H と log E が一方の符号の加法的関数になり病的解が消える。g, h の正値性で f は単調（ab > 0）。f の正値性で log 型と b<0 を除き、c >= 0 を出す。",
   "lemma": "L005-rplus-pexider.md"
  }
 ]

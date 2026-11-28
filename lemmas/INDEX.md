@@ -4,28 +4,28 @@
 
 | ID | 方程式 | 関数 | 結論 | 状態 | 依存 |
 |---|---|---|---|---|---|
-| L001 | f(xy + g(x)) = x f(y) + h(x)（x ≠ 0） | f, g, h: ℝ → ℝ | f(x) = ax + b | reviewed | — |
-| L002 | f(f(x)f(y) + g(x)) = y f(x) + h(x) | f, g, h: ℝ → ℝ | f(x) = 0、f(x) = x + b、または f(x) = −x + b | reviewed | L004 |
-| L003 | f(f(xy) + g(x)) = y f(x) + h(x) | f, g, h: ℝ → ℝ | f(x) = 0 または f(x) = x | reviewed | — |
-| L004 | f(c f(x)f(y) + g(x)) = d y f(x) + h(x)（c, d ≠ 0） | f, g, h: ℝ → ℝ | d/c > 0 なら f(x) = 0 または f(x) = ax + b（a² = d/c）。d/c < 0 なら f(x) = 0 | reviewed | L001 |
-| L005 | f(x + xy) = f(x) + g(x)h(y) | f, g, h: ℝ⁺ → ℝ⁺ | f(x) = ax^k + b（a > 0、k > 0、b ≥ 0） | reviewed | — |
-| L006 | f(xy + g(x)) = m(x) f(y) + h(x)（x ≠ 0） | f, g, h: ℝ → ℝ、m: ℝ \ {0} → ℝ は m(xy) = m(x)m(y) | f(x) = a·m̄(x − c) + b（m̄ は m に m̄(0) = 0 を加えた関数） | reviewed | K007 |
-| C007 | f(x + y g(x)) = f(x) + h(y) | f, g, h: ℝ⁺ → ℝ⁺ | 予想: f(x) = ax + b または f(x) = a log(x + s) + b | conjecture | — |
+| L001 | f(xy + g(x)) = x f(y) + h(x)（x ≠ 0） | f, g, h: ℝ → ℝ | f(x) = ax + b、h(x) = a g(x) + b(1 − x) | reviewed | — |
+| L002 | f(f(x)f(y) + g(x)) = y f(x) + h(x) | f, g, h: ℝ → ℝ | f(x) = 0、h(x) = 0、または f(x) = ax + b、h(x) = ab f(x) + a g(x) + b（a = ±1） | reviewed | L004 |
+| L003 | f(f(xy) + g(x)) = y f(x) + h(x) | f, g, h: ℝ → ℝ | f(x) = 0、h(x) = 0、または f(x) = x、h(x) = g(x) | reviewed | — |
+| L004 | f(c f(x)f(y) + g(x)) = d y f(x) + h(x)（c, d ≠ 0） | f, g, h: ℝ → ℝ | f(x) = 0、h(x) = 0、または f(x) = ax + b、h(x) = abc f(x) + a g(x) + b（a² = d/c。d/c < 0 なら f(x) = 0 だけ） | reviewed | L001 |
+| L005 | f(x + xy) = f(x) + g(x)h(y) | f, g, h: ℝ⁺ → ℝ⁺ | f(x) = ax^b + c、g(x) = dx^b、h(x) = (a/d)((1 + x)^b − 1)（a, b, d > 0、c ≥ 0） | reviewed | — |
+| L006 | f(xy + g(x)) = m(x) f(y) + h(x)（x ≠ 0） | f, g, h: ℝ → ℝ、m: ℝ \ {0} → ℝ は m(xy) = m(x)m(y) | f(x) = a·m̄(x − c) + b（m̄(0) = 0）。m が恒等写像でなければ h(x) = b(1 − m(x))、さらに f が定数でなければ g(x) = c(1 − x) | reviewed | K007 |
+| C007 | f(x + y g(x)) = f(x) + h(y) | f, g, h: ℝ⁺ → ℝ⁺ | 予想: f(x) = ax + b、g(x) = c、h(x) = acx、または f(x) = a log(x + b) + c、g(x) = d(x + b)、h(x) = a log(1 + dx) | conjecture | — |
 
 ## 既知の補題
 
 | ID | 方程式 | 関数 | 結論 | 状態 | 依存 |
 |---|---|---|---|---|---|
-| K001 | f(x + y) = f(x) + f(y) | f: ℝ → ℝ | f(qx) = q f(x)（q ∈ ℚ）。単調、1点で連続、または区間で有界なら f(x) = cx | known | — |
+| K001 | f(x + y) = f(x) + f(y) | f: ℝ → ℝ | f(qx) = q f(x)（q ∈ ℚ）。単調、1点で連続、または区間で有界なら f(x) = ax | known | — |
 | K002 | f(x + y) = f(x) f(y) | f: ℝ → ℝ | f(x) = 0 または f(x) = e^{A(x)} | known | K001 |
 | K003 | f(xy) = f(x) + f(y) | f: ℝ⁺ → ℝ | f(x) = A(log x) | known | K001 |
 | K004 | f(xy) = f(x) f(y) | f: ℝ⁺ → ℝ | f(x) = 0 または f(x) = e^{A(log x)} | known | K002 |
-| K005 | f((x + y)/2) = (f(x) + f(y))/2 | f: ℝ → ℝ | f(x) = A(x) + b | known | K001 |
+| K005 | f((x + y)/2) = (f(x) + f(y))/2 | f: ℝ → ℝ | f(x) = A(x) + a | known | K001 |
 | K006 | f(x + y) = g(x) + h(y) | f, g, h: ℝ → ℝ | f(x) = A(x) + a + b、g(x) = A(x) + a、h(x) = A(x) + b | known | K001 |
 | K007 | f(x + y) = f(x) + f(y)、f(xy) = f(x) f(y) | f: ℝ → ℝ | f(x) = 0 または f(x) = x | known | K001 |
-| K008 | f(x + y) + f(x − y) = 2f(x) + 2f(y) | f: ℝ → ℝ | f(x) = B(x, x)（B は対称で各変数について加法的）。連続なら f(x) = cx² | known | K001 |
+| K008 | f(x + y) + f(x − y) = 2f(x) + 2f(y) | f: ℝ → ℝ | f(x) = B(x, x)（B は対称で各変数について加法的）。連続なら f(x) = ax² | known | K001 |
 | K009 | f(x + y) + f(x − y) = 2f(x) f(y) | f: ℝ → ℝ（連続） | f(x) = 0、f(x) = cos(ax)、または f(x) = cosh(ax) | known | — |
-| K010 | f(g(x) + y) = h(x) + f(y) | f, g, h: ℝ⁺ → ℝ⁺ | g(x) = c h(x)（c > 0 は定数） | known | — |
+| K010 | f(g(x) + y) = h(x) + f(y) | f, g, h: ℝ⁺ → ℝ⁺ | g(x)/h(x) は定数 | known | — |
 
 ## 帰着の地図
 

@@ -13,8 +13,8 @@ f, g, h: ℝ⁺ → ℝ⁺ がすべての x, y > 0 で
 
 を満たすなら、次のどちらかである。
 
-- f(t) = at + b（a > 0, b ≥ 0）。このとき g ≡ c（定数 c > 0）、h(y) = acy。
-- f(t) = a log(t + s) + b（a > 0, s > 0, a log s + b ≥ 0）。このとき g(x) = c(x + s)（c > 0）、h(y) = a log(1 + cy)。
+- 定数 a > 0、b ≥ 0、c > 0 によって f(x) = ax + b、g(x) = c、h(x) = acx。
+- 定数 a > 0、b > 0、c（a log b + c ≥ 0）、d > 0 によって f(x) = a log(x + b) + c、g(x) = d(x + b)、h(x) = a log(1 + dx)。
 
 逆に、これらは解になる。
 
