@@ -9,7 +9,7 @@
 | L003 | f(f(xy) + g(x)) = y f(x) + h(x) | f, g, h: ℝ → ℝ | f(x) = 0 または f(x) = x | proved | — |
 | L004 | f(c f(x)f(y) + g(x)) = d y f(x) + h(x)（c, d ≠ 0） | f, g, h: ℝ → ℝ | d/c > 0 なら f(x) = 0 または f(x) = ax + b（a² = d/c）。d/c < 0 なら f(x) = 0 | proved | L001 |
 | C005 | f(x + xy) = f(x) + g(x)h(y) | f, g, h: ℝ⁺ → ℝ⁺ | 予想: f(x) = ax^k + b | conjecture | — |
-| L006 | f(xy + g(x)) = m(x) f(y) + h(x)（x ≠ 0） | f, g, h: ℝ → ℝ、m: ℝ \ {0} → ℝ は m(xy) = m(x)m(y) で、m(x) ≠ x となる x がある | f(x) = a·m̄(x − c) + b（m̄ は m に m̄(0) = 0 を加えた関数） | reviewed | K007 |
+| L006 | f(xy + g(x)) = m(x) f(y) + h(x)（x ≠ 0） | f, g, h: ℝ → ℝ、m: ℝ \ {0} → ℝ は m(xy) = m(x)m(y) | f(x) = a·m̄(x − c) + b（m̄ は m に m̄(0) = 0 を加えた関数） | proved | K007 |
 | C007 | f(x + y g(x)) = f(x) + h(y) | f, g, h: ℝ⁺ → ℝ⁺ | 予想: f(x) = ax + b または f(x) = a log(x + s) + b | conjecture | — |
 
 ## 既知の補題
@@ -33,7 +33,7 @@ K001 ← K002 ← K004
 K001 ← K003, K005, K006, K007, K008
 K007 ← L006（④）
 L001 ← L004 ← L002
-L001 ～ L006（同じ方法。L006 は m(x) ≠ x となる x がある場合で、証明を m(x) = x にすると L001 の証明になる）
+L006 ⊃ L001（L006 の m(x) = x の場合が L001。証明もその場合は L001 と同じ）
 L003（独立: 固定点論法）
 C005 ↔ C007（内側の写像と外側の係数の役割を入れ替えた対。べき ↔ 1次・対数）
 ```
