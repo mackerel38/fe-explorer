@@ -123,5 +123,103 @@
   ],
   "status": "filtered",
   "notes": "L001 の右辺に y の関数 i(y) を足したもの。x = 0 では i が定数とすぐ分かるので、0*(1/x) で x = 0 を外している。"
+ },
+ {
+  "id": "Z1129a",
+  "eq": "f(x*f(y) + g(x)) == x*y + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "conjecture",
+  "notes": "全単射 → L001 に帰着の見込み。f(x) = ±x + b を予想。",
+  "lemma": "C015-xfy-xy.md"
+ },
+ {
+  "id": "Z1129b",
+  "eq": "f(f(x)*y + g(x)) == x*y + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "filtered",
+  "notes": "1つの x で f が1次式に決まる。f(x) = ±x を予想。"
+ },
+ {
+  "id": "Z1129c",
+  "eq": "f(x + f(y)) == f(x) + y",
+  "domain": "R+",
+  "unknowns": [
+   "f"
+  ],
+  "status": "conjecture",
+  "notes": "正値性で加法的関数の病的解を消す。f(x) = x を予想。",
+  "codomain": "R+",
+  "lemma": "C014-rplus-shift-identity.md"
+ },
+ {
+  "id": "Z1129d",
+  "eq": "f(x + g(y)) == f(x) + y",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g"
+  ],
+  "status": "filtered",
+  "notes": "K010（fgh lemma）に帰着の見込み。f(x) = ax + b, g(x) = x/a を予想。",
+  "codomain": "R+"
+ },
+ {
+  "id": "Z1129e",
+  "eq": "f(x + g(y)) == h(x) + y",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "filtered",
+  "notes": "Z1129d の Pexider 版。f, h が1次式を予想。",
+  "codomain": "R+"
+ },
+ {
+  "id": "Z1129f",
+  "eq": "f(f(x*y) + g(x)) == y*f(x) + h(x)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "L003 の定義域を R+ に。f(x) = x を予想。",
+  "codomain": "R+"
+ },
+ {
+  "id": "Z1129g",
+  "eq": "f(x + g(y)) == g(x) + f(y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g"
+  ],
+  "status": "filtered",
+  "notes": "対称な Pexider。f(x) = x + b, g(x) = x + c（傾きが 1 に決まる）を予想。",
+  "codomain": "R+"
+ },
+ {
+  "id": "Z1129h",
+  "eq": "f(x + y) + f(x*y) == f(x) + f(y) + f(x)*f(y)",
+  "domain": "R",
+  "unknowns": [
+   "f"
+  ],
+  "status": "conjecture",
+  "notes": "環準同型（K007）を1本の式にしたもの。f(x) = 0 か x を予想。",
+  "lemma": "C013-ring-hom-single.md"
  }
 ]
