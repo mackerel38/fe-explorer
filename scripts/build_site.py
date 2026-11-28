@@ -2,7 +2,7 @@
 """GitHub Pages 用の静的サイト「FE 補題一覧」を作る（補題の一覧と、補題ごとの命題・証明のページ）。
 
 使い方: python3 scripts/build_site.py --out _site
-入力: lemmas/INDEX.md の表（ID・方程式・定義域・結論・状態・依存）と、lemmas/<ID>-*.md の「記号」「命題」「証明」の節。
+入力: lemmas/INDEX.md の表（ID・方程式・関数・結論・状態・依存）と、lemmas/<ID>-*.md の「記号」「命題」「証明」の節。
 載せるのは状態が known / proved / reviewed / formalized の補題だけ（予想・反証済みは載せない）。
 補題ファイルのそれ以外の節（ツールの証拠、レビュー記録、メモなど）と、先頭の箇条書き（状態・問題 ID など）は載せない。
 """
@@ -49,6 +49,7 @@ h2.sec { margin:32px 0 14px; font-size:1.2rem; } h2.sec:first-of-type { margin-t
 .card .eq { white-space:normal; }
 .lemma .eq { font-size:1.4rem; margin:20px 0; white-space:normal; }
 .lemma .sol { font-size:1rem; }
+.sol.concl { color:#222; margin-top:2px; }
 .src { color:#666; font-size:.9rem; margin-top:8px; }
 h3 { margin:32px 0 10px; font-size:1.1rem; }
 .body { background:#fff; border:1px solid #e2e2e2; border-radius:10px; padding:4px 20px; }
@@ -87,7 +88,7 @@ def read_index():
         files = sorted(LEMMAS.glob(f"{c[0]}-*.md"))
         if not files:
             raise SystemExit(f"{c[0]} の補題ファイルが lemmas/ にありません")
-        rows.append({"id": c[0], "eq": c[1], "dom": c[2], "concl": c[3], "status": c[4], "dep": c[5],
+        rows.append({"id": c[0], "eq": c[1], "sig": c[2], "concl": c[3], "status": c[4], "dep": c[5],
                      "file": files[0]})
     rows.sort(key=lambda r: r["id"])
     return rows
@@ -255,7 +256,8 @@ def main():
         return f'<div class="head"><{tag} class="id">{r["id"]}{name}</{tag}><span class="status">{label}</span></div>', cls
 
     def summary(r, ctx):
-        return f'<div class="sol">定義域: {inline(r["dom"], ctx)}　結論: {inline(r["concl"], ctx)}</div>'
+        return (f'<div class="sol">{inline(r["sig"], ctx)}</div>'
+                f'<div class="sol concl">⇒ {inline(r["concl"], ctx)}</div>')
 
     # 補題ごとのページ
     for k, r in enumerate(rows):
