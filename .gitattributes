@@ -1,0 +1,2 @@
+# 複数の場所（ローカルと GitHub Actions）から追記されるので、マージでは両方の行を残す
+results/log.jsonl merge=union

@@ -1,0 +1,326 @@
+[
+ {
+  "id": "G-weighted-shift-2135c1",
+  "eq": "f(x*y + g(x)) == x*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-9d58fe",
+  "eq": "f(x*y + g(x)) == x**2*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-ee4596",
+  "eq": "f(x*y + g(x)) == x**3*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-7503e2",
+  "eq": "f(x*y + g(x)) == 1/x*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-2b9b50",
+  "eq": "f(x*y + g(x)) == x**(-2)*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-4f0b02",
+  "eq": "f(x*y + g(x)) == 1*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-fbc1fb",
+  "eq": "f(x*y + g(x)) == 2*x*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-5bc27e",
+  "eq": "f(x*y + g(x)) == (x + 1)*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-b14c64",
+  "eq": "f(x*y + g(x)) == -x*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-2482fb",
+  "eq": "f(x*x*y + g(x)) == x*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-2b1827",
+  "eq": "f(x*x*y + g(x)) == x**2*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-49d1c7",
+  "eq": "f(x*x*y + g(x)) == x**3*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-462ce9",
+  "eq": "f(x*x*y + g(x)) == 1/x*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-3428e4",
+  "eq": "f(x*x*y + g(x)) == x**(-2)*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-40aa82",
+  "eq": "f(x*x*y + g(x)) == 1*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-7259ea",
+  "eq": "f(x*x*y + g(x)) == 2*x*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-4ac676",
+  "eq": "f(x*x*y + g(x)) == (x + 1)*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-eb39e0",
+  "eq": "f(x*x*y + g(x)) == -x*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-4fc28e",
+  "eq": "f(y/x + g(x)) == x*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-e3b242",
+  "eq": "f(y/x + g(x)) == x**2*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-d2fa03",
+  "eq": "f(y/x + g(x)) == x**3*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-ed08fa",
+  "eq": "f(y/x + g(x)) == 1/x*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-06d1f4",
+  "eq": "f(y/x + g(x)) == x**(-2)*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-ebec58",
+  "eq": "f(y/x + g(x)) == 1*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-ad9905",
+  "eq": "f(y/x + g(x)) == 2*x*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-5288c5",
+  "eq": "f(y/x + g(x)) == (x + 1)*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ },
+ {
+  "id": "G-weighted-shift-267025",
+  "eq": "f(y/x + g(x)) == -x*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=weighted-shift"
+ }
+]

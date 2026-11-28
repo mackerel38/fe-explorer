@@ -1,0 +1,32 @@
+[
+ {
+  "id": "E1128a",
+  "eq": "f(x*f(y) + g(x)) == y*f(x) + h(x)",
+  "domain": "R",
+  "status": "open",
+  "notes": "INDEX の観察（F_7 で t^5 = 1/t 型）。1/t は t=0 で 0 と置けば実数でも解になるはず。乗法的な対合 M(M(y))=y なら何でも解になる疑い（病的解）。"
+ },
+ {
+  "id": "E1128b",
+  "eq": "f(x + y*g(x)) == f(x) + h(y)",
+  "domain": "R+",
+  "codomain": "R+",
+  "status": "open",
+  "notes": "正値性で単調化。g 定数なら f アフィン、g = c(x+s) なら f = a log(t+s) + b、と予想。"
+ },
+ {
+  "id": "E1128c",
+  "eq": "f(x*y + g(x)) == x*f(y) + h(x)",
+  "domain": "R+",
+  "codomain": "R+",
+  "status": "open",
+  "notes": "L001 の定義域を R+ に変えたもの。xy + g(x) が全体を動かないので L001 の証明はそのままでは通らない。"
+ },
+ {
+  "id": "E1128d",
+  "eq": "f(x*y + g(x)) == x*f(y) + h(y)",
+  "domain": "R",
+  "status": "open",
+  "notes": "L001 で h の引数を x から y に入れ替えたもの。"
+ }
+]

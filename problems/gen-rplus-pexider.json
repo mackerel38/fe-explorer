@@ -1,0 +1,254 @@
+[
+ {
+  "id": "G-rplus-pexider-fdb66b",
+  "eq": "f(x + x*y) == f(x) + g(x)*h(y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-39ea0f",
+  "eq": "f(x + x*y) == f(x) + g(x)*h(x*y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-34af47",
+  "eq": "f(x + x*y) == f(x) + g(x)*h(y/x)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-cc4d19",
+  "eq": "f(x*y) == f(x) + g(x)*h(y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-89e96f",
+  "eq": "f(x*y) == f(x) + g(x)*h(x*y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-a6fe26",
+  "eq": "f(x*y) == f(x) + g(x)*h(y/x)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-4214f3",
+  "eq": "f(x + y) == f(x) + g(x)*h(y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-850c69",
+  "eq": "f(x + y) == f(x) + g(x)*h(x*y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-a715a7",
+  "eq": "f(x + y) == f(x) + g(x)*h(y/x)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-055b9c",
+  "eq": "f(x*y + y) == f(x) + g(x)*h(y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-932233",
+  "eq": "f(x*y + y) == f(x) + g(x)*h(x*y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-444631",
+  "eq": "f(x*y + y) == f(x) + g(x)*h(y/x)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-5a7392",
+  "eq": "f(x + x*y + y) == f(x) + g(x)*h(y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-682ee4",
+  "eq": "f(x + x*y + y) == f(x) + g(x)*h(x*y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-e91ae3",
+  "eq": "f(x + x*y + y) == f(x) + g(x)*h(y/x)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-8eb01b",
+  "eq": "f(x*(1 + y)**2) == f(x) + g(x)*h(y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-a6a0f3",
+  "eq": "f(x*(1 + y)**2) == f(x) + g(x)*h(x*y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-bfe5a1",
+  "eq": "f(x*(1 + y)**2) == f(x) + g(x)*h(y/x)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-9bab8a",
+  "eq": "f(x + y/x) == f(x) + g(x)*h(y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-9435ca",
+  "eq": "f(x + y/x) == f(x) + g(x)*h(x*y)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ },
+ {
+  "id": "G-rplus-pexider-f087df",
+  "eq": "f(x + y/x) == f(x) + g(x)*h(y/x)",
+  "domain": "R+",
+  "unknowns": [
+   "f",
+   "g",
+   "h"
+  ],
+  "status": "open",
+  "notes": "template=rplus-pexider"
+ }
+]

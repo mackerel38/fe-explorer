@@ -1,0 +1,111 @@
+# 重い計算（p=11, 13 の finite、大きな scan など）を GitHub Actions で実行する。
+#
+#   gh workflow run fe-run.yml -f label=E1128a-big \
+#     -f commands=$'finite E1128a -p 11 --budget 5000000\nfinite E1128a -p 13 --budget 5000000'
+#
+# commands は「python -m fe に渡す引数」を1行に1つ（; 区切りも可）。1行ずつ別のジョブで並列に走り、
+# 最後に collect ジョブが results/log.jsonl への追記と results/runs/<run_id>/ への出力保存をコミットする。
+name: fe-run
+run-name: "fe-run: ${{ inputs.label || 'manual' }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      commands:
+        description: "python -m fe の引数。1行（または ; 区切り）に1つ。1つずつ別ジョブで並列実行"
+        required: true
+        type: string
+      label:
+        description: "実行の名前（任意。results のコミットメッセージにも入る）"
+        required: false
+        type: string
+      minutes:
+        description: "1コマンドの上限（分）。超えたら打ち切って、そこまでの出力を保存する（最大 340）"
+        required: false
+        default: "340"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        env:
+          CMDS: ${{ inputs.commands }}
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          cmds = [c.strip() for c in os.environ["CMDS"].replace(";", "\n").splitlines() if c.strip()]
+          if not cmds:
+              raise SystemExit("commands が空です")
+          inc = [{"i": i, "cmd": c} for i, c in enumerate(cmds)]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matrix=" + json.dumps({"include": inc}, ensure_ascii=False) + "\n")
+          EOF
+
+  run:
+    needs: plan
+    name: "fe ${{ matrix.cmd }}"
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: python -m fe
+        env:
+          CMD: ${{ matrix.cmd }}
+          IDX: ${{ matrix.i }}
+          MINUTES: ${{ inputs.minutes }}
+          PYTHONUNBUFFERED: "1"
+        run: python .github/scripts/run_one.py
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: run-${{ matrix.i }}
+          path: out/
+          if-no-files-found: ignore
+
+  collect:
+    needs: [plan, run]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}   # 取り消した run の結果はコミットしない
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          path: artifacts
+          pattern: run-*
+      - name: 結果を results/ にまとめる
+        env:
+          RUN_ID: ${{ github.run_id }}
+          LABEL: ${{ inputs.label }}
+          CMDS: ${{ inputs.commands }}
+        run: python3 .github/scripts/collect.py artifacts
+      - name: commit & push
+        env:
+          RUN_ID: ${{ github.run_id }}
+          LABEL: ${{ inputs.label }}
+        run: |
+          git config user.name "mackerel38"
+          git config user.email "153431867+mackerel38@users.noreply.github.com"
+          git add results
+          if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
+          git commit -q -m "results: fe-run ${RUN_ID} ${LABEL}"
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            sleep $((i * 5))
+            git pull --rebase -q   # results/log.jsonl は merge=union なので追記どうしは衝突しない
+          done
+          exit 1
