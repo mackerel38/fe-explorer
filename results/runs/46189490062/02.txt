@@ -1,0 +1,3 @@
+# python -m fe finite Y1129c -p 7 --budget 50000000
+# status=ok seconds=6444.2
+{"id": "Y1129c", "p": 7, "complete": false, "verdict": "budget-exceeded", "n_target": 0, "classes": {}, "exotic_examples": [], "nodes": 10000000003, "method": "fast", "seconds": 6444.06}

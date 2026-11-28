@@ -1,0 +1,3 @@
+# python -m fe finite Y1129a -p 7 --budget 50000000
+# status=ok seconds=2973.9
+{"id": "Y1129a", "p": 7, "complete": true, "verdict": "rigid-affine", "n_target": 49, "classes": {"constant": 7, "affine": 42}, "exotic_examples": [], "nodes": 4506405687, "method": "fast", "seconds": 2973.8}
