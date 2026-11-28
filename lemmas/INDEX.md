@@ -14,7 +14,7 @@
 | C008 | f(xy + g(x)) = m(x) f(y) + h(x)（x > 0） | f, g, h: ℝ → ℝ、m: ℝ⁺ → ℝ は m(xy) = m(x)m(y) | 予想: f(x) = a·m(x − c) + b（x > c）、b（x = c）、d·m(c − x) + b（x < c）。f が1次式でなければ g(x) = c(1 − x)、h(x) = b(1 − m(x)) | conjecture | — |
 | C009 | f(x + y) = f(x) + g(x)h(y) | f, g, h: ℝ⁺ → ℝ⁺ | 予想: f(x) = ax + b、g(x) = c、h(x) = (a/c)x、または f(x) = ae^{bx} + c、g(x) = de^{bx}、h(x) = (a/d)(e^{bx} − 1) | conjecture | — |
 | C010 | f(x + xy) = f(x)h(y) + g(x) | f, g, h: ℝ⁺ → ℝ⁺ | 予想: f(x) = ax^b、g(x) = acx^b、h(x) = (1 + x)^b − c | conjecture | — |
-| L011 | f(xy + g(x)) = m(x) h(y) + i(x)（x ≠ 0） | f, g, h, i: ℝ → ℝ、m: ℝ \ {0} → ℝ は m(xy) = m(x)m(y)（恒等的に 0 でない） | f(x) = a·m̄(x − c) + b、h(x) = a·m̄(x − d) + e。m が恒等写像でなければ i(x) = b − e·m(x)、さらに f が定数でなければ g(x) = c − dx | proved | L006 |
+| L011 | f(xy + g(x)) = m(x) h(y) + i(x)（x ≠ 0） | f, g, h, i: ℝ → ℝ、m: ℝ \ {0} → ℝ は m(xy) = m(x)m(y)（恒等的に 0 でない） | f(x) = a·m̄(x − c) + b、h(x) = a·m̄(x − d) + e。m が恒等写像でなければ i(x) = b − e·m(x)、さらに f が定数でなければ g(x) = c − dx | reviewed | L006 |
 | C012 | f(h(xy) + g(x)) = y f(x) + i(x) | f, g, h, i: ℝ → ℝ | 予想: f(x) = 0、i(x) = 0、または f(x) = ax、h(x) = x + b、i(x) = a g(x) + ab | conjecture | — |
 
 ## 既知の補題

@@ -40,7 +40,7 @@
    "h",
    "i"
   ],
-  "status": "proved",
+  "status": "reviewed",
   "notes": "L001 の Pexider 化（右辺の f を h に）。x = 1 で h を消せば L001 に帰着するはず。",
   "lemma": "L011-pexider-weighted-shift.md"
  },
@@ -54,7 +54,7 @@
    "h",
    "i"
   ],
-  "status": "proved",
+  "status": "reviewed",
   "notes": "L006（m = x^2）の Pexider 化。x = 1 で L006 に帰着するはず。",
   "lemma": "L011-pexider-weighted-shift.md"
  },
