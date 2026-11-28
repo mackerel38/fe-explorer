@@ -40,8 +40,9 @@
    "h",
    "i"
   ],
-  "status": "open",
-  "notes": "L001 の Pexider 化（右辺の f を h に）。x = 1 で h を消せば L001 に帰着するはず。"
+  "status": "conjecture",
+  "notes": "L001 の Pexider 化（右辺の f を h に）。x = 1 で h を消せば L001 に帰着するはず。",
+  "lemma": "C011-pexider-weighted-shift.md"
  },
  {
   "id": "Y1129b",
@@ -53,8 +54,9 @@
    "h",
    "i"
   ],
-  "status": "open",
-  "notes": "L006（m = x^2）の Pexider 化。x = 1 で L006 に帰着するはず。"
+  "status": "conjecture",
+  "notes": "L006（m = x^2）の Pexider 化。x = 1 で L006 に帰着するはず。",
+  "lemma": "C011-pexider-weighted-shift.md"
  },
  {
   "id": "Y1129c",
@@ -66,8 +68,9 @@
    "h",
    "i"
   ],
-  "status": "open",
-  "notes": "L003 の内側の f を h に置き換えたもの。f(0) = 0 と全射は L003 と同じ。"
+  "status": "conjecture",
+  "notes": "L003 の内側の f を h に置き換えたもの。f(0) = 0 と全射は L003 と同じ。",
+  "lemma": "C012-fhxy-plus-g.md"
  },
  {
   "id": "Y1129d",
@@ -79,7 +82,7 @@
    "h",
    "i"
   ],
-  "status": "open",
+  "status": "refuted",
   "notes": "L002 の内側の f(x) を h に。対照: h(x) = x で E1128a になり、乗法的な対合の病的解を含むので強くないはず。"
  },
  {
@@ -92,7 +95,7 @@
    "h",
    "i"
   ],
-  "status": "open",
+  "status": "refuted",
   "notes": "L001 の拡大率を未知関数 i に。対照: 乗法的な全単射 M で f = M^{-1}, i = M が解（病的）なので強くないはず。"
  },
  {
@@ -105,7 +108,7 @@
    "h",
    "i"
   ],
-  "status": "open",
+  "status": "filtered",
   "notes": "L001 の内側に y の関数 i(y) を足したもの。i が定数に決まるはず。"
  },
  {
@@ -118,7 +121,7 @@
    "h",
    "i"
   ],
-  "status": "open",
+  "status": "filtered",
   "notes": "L001 の右辺に y の関数 i(y) を足したもの。x = 0 では i が定数とすぐ分かるので、0*(1/x) で x = 0 を外している。"
  }
 ]

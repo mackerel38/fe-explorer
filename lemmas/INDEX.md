@@ -14,6 +14,8 @@
 | C008 | f(xy + g(x)) = m(x) f(y) + h(x)（x > 0） | f, g, h: ℝ → ℝ、m: ℝ⁺ → ℝ は m(xy) = m(x)m(y) | 予想: f(x) = a·m(x − c) + b（x > c）、b（x = c）、d·m(c − x) + b（x < c）。f が1次式でなければ g(x) = c(1 − x)、h(x) = b(1 − m(x)) | conjecture | — |
 | C009 | f(x + y) = f(x) + g(x)h(y) | f, g, h: ℝ⁺ → ℝ⁺ | 予想: f(x) = ax + b、g(x) = c、h(x) = (a/c)x、または f(x) = ae^{bx} + c、g(x) = de^{bx}、h(x) = (a/d)(e^{bx} − 1) | conjecture | — |
 | C010 | f(x + xy) = f(x)h(y) + g(x) | f, g, h: ℝ⁺ → ℝ⁺ | 予想: f(x) = ax^b、g(x) = acx^b、h(x) = (1 + x)^b − c | conjecture | — |
+| C011 | f(xy + g(x)) = m(x) h(y) + i(x)（x ≠ 0） | f, g, h, i: ℝ → ℝ、m: ℝ \ {0} → ℝ は m(xy) = m(x)m(y)（恒等的に 0 でない） | 予想: f(x) = a·m̄(x − c) + b、h(x) = a·m̄(x − d) + e。m が恒等写像でなく f が定数でなければ g(x) = c − dx、i(x) = b − e·m(x) | conjecture | — |
+| C012 | f(h(xy) + g(x)) = y f(x) + i(x) | f, g, h, i: ℝ → ℝ | 予想: f(x) = 0、i(x) = 0、または f(x) = ax、h(x) = x + b、i(x) = a g(x) + ab | conjecture | — |
 
 ## 既知の補題
 
@@ -43,6 +45,8 @@ L005 ↔ C007（内側の写像と外側の係数の役割を入れ替えた対�
 L006 ～ C008（拡大率が正の数だけの版。c の左右で係数が分かれる）
 L005 ～ C009（L005 の加法版。「F(u + v) = F(u) + G(u)H(v)、u ∈ I」の親補題で両方を出せる見込み）
 L005 ～ C010（右辺の和と積を入れ替えた対。ax^b + c ↔ 単項式 ax^b）
+L006 ← C011（Pexider 版。x = 1 で h を消せば L006 に帰着する見込み）
+L003 ～ C012（内側の f を h に置き換えたもの）
 ```
 
 ## 観察メモ（ツール由来、未証明）
@@ -55,3 +59,5 @@ L005 ～ C010（右辺の和と積を入れ替えた対。ax^b + c ↔ 単項式
 - 重み m が乗法的でない `f(xy + g(x)) = m(x) f(y) + h(x)`（m = 2x, −x, x + 1）: F_p（p = 5, 7。2x と x + 1 は p = 11 でも）では only-constant。L006 の②で y の係数が m(x)m(z) と m(xz) でずれ、F(u + d) = λF(u) + μ（λ ≠ 1）の形が出るのが原因と思われる。
 - **拡大率が x² の `f(x²y + g(x)) = x² f(y) + h(x)`（G-weighted-shift-2b1827）**: 予想 C008 にまとめた。F_p の全解が「c からの差が平方剰余か非剰余かで係数が分かれる」族と完全に一致（p = 5, 7）。
 - **L003 に定数 c, d を入れた `f(c f(xy) + g(x)) = d y f(x) + h(x)`（X1129a: c = 2, d = 3、X1129b: c = 1, d = −1）**: F_p（p = 5, 7）で f は 0 と (d/c)x の2つだけ（rigid-affine）、rigidity は 0 次元。L004 と違って平方根が出ないので、d/c < 0 でも解が消えない。L003 の証明をそのまま c, d 付きでたどれば f(x) = (d/c)x、h(x) = (d/c)g(x) が出る見込みで、新しさは小さいので予想ファイルにはしていない。
+- **4関数の対照例（2026-11-29）**: `f(h(x)f(y) + g(x)) = y f(x) + i(x)`（Y1129d）と `f(i(x)y + g(x)) = x f(y) + h(x)`（Y1129e）は F_p では rigid-power だが、**強い補題ではない**。Y1129d は h(x) = x とすると E1128a になり、乗法的な対合の病的解を含む（f(x) = 1/x、h(x) = x も解で verify 済み）。Y1129e は乗法的な全単射 M について f = M⁻¹、i = M が解（f(x) = x³、i(x) = x^{1/3} を verify 済み）。どちらも、未知関数が「拡大率」の位置に入ると乗法的な関数の自由度が残る、という型。
+- **y の関数を足した L001**: `f(xy + g(x) + i(y)) = x f(y) + h(x)`（Y1129f）と `f(xy + g(x)) = x f(y) + h(x) + i(y)`（x ≠ 0、Y1129g）は、F_p（p = 5）で rigid-affine、rigidity は {1, x}。i は定数に決まり L001 に戻る見込み（i を x の1次式にすると verify で弾かれる）。p = 7 は Actions で実行中。
