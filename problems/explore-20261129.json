@@ -26,7 +26,7 @@
   "eq": "f(x + x*y) == f(x)*h(y) + g(x)",
   "domain": "R+",
   "codomain": "R+",
-  "status": "proved",
+  "status": "reviewed",
   "notes": "L005 の右辺の和と積を入れ替えたもの。",
   "lemma": "L010-rplus-monomial.md"
  },
