@@ -11,7 +11,7 @@
   "eq": "f(x + y*g(x)) == f(x) + h(y)",
   "domain": "R+",
   "codomain": "R+",
-  "status": "proved",
+  "status": "reviewed",
   "notes": "正値性で単調化。g 定数なら f アフィン、g = c(x+s) なら f = a log(t+s) + b、と予想。",
   "lemma": "L007-rplus-log-shift.md"
  },

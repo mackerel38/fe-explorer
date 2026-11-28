@@ -10,7 +10,7 @@
 | L004 | f(c f(x)f(y) + g(x)) = d y f(x) + h(x)（c, d ≠ 0） | f, g, h: ℝ → ℝ | f(x) = 0、h(x) = 0、または f(x) = ax + b、h(x) = abc f(x) + a g(x) + b（a² = d/c。d/c < 0 なら f(x) = 0 だけ） | reviewed | L001 |
 | L005 | f(x + xy) = f(x) + g(x)h(y) | f, g, h: ℝ⁺ → ℝ⁺ | f(x) = ax^b + c、g(x) = dx^b、h(x) = (a/d)((1 + x)^b − 1)（a, b, d > 0、c ≥ 0） | reviewed | — |
 | L006 | f(xy + g(x)) = m(x) f(y) + h(x)（x ≠ 0） | f, g, h: ℝ → ℝ、m: ℝ \ {0} → ℝ は m(xy) = m(x)m(y) | f(x) = a·m̄(x − c) + b（m̄(0) = 0）。m が恒等写像でなければ h(x) = b(1 − m(x))、さらに f が定数でなければ g(x) = c(1 − x) | reviewed | K007 |
-| L007 | f(x + y g(x)) = f(x) + h(y) | f, g, h: ℝ⁺ → ℝ⁺ | f(x) = ax + b、g(x) = c、h(x) = acx、または f(x) = a log(x + b) + c、g(x) = d(x + b)、h(x) = a log(1 + dx) | proved | L005 |
+| L007 | f(x + y g(x)) = f(x) + h(y) | f, g, h: ℝ⁺ → ℝ⁺ | f(x) = ax + b、g(x) = c、h(x) = acx、または f(x) = a log(x + b) + c、g(x) = d(x + b)、h(x) = a log(1 + dx) | reviewed | L005 |
 | L008 | f(xy + g(x)) = m(x) f(y) + h(x)（x > 0） | f, g, h: ℝ → ℝ、m: ℝ⁺ → ℝ は m(xy) = m(x)m(y) | f(x) = a·m(x − c) + b（x > c）、b（x = c）、d·m(c − x) + b（x < c）。f が1次式でなければ g(x) = c(1 − x)、h(x) = b(1 − m(x)) | proved | K001 |
 | L009 | f(x + y) = f(x) + g(x)h(y) | f, g, h: ℝ⁺ → ℝ⁺ | f(x) = ax + b、g(x) = c、h(x) = (a/c)x、または f(x) = ae^{bx} + c、g(x) = de^{bx}、h(x) = (a/d)(e^{bx} − 1) | proved | L005 |
 | L010 | f(x + xy) = f(x)h(y) + g(x) | f, g, h: ℝ⁺ → ℝ⁺ | f(x) = ax^b、g(x) = acx^b、h(x) = (1 + x)^b − c | proved | — |
