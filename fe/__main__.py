@@ -2,7 +2,7 @@
 
   list                                   問題一覧
   finite  ID [-p 5 7]                    有限体 F_p での全探索フィルタ
-  verify  ID --f EXPR --g EXPR --h EXPR  候補解の数値チェック（t を変数に書く）
+  verify  ID --f EXPR --g EXPR --h EXPR [--i EXPR]  候補解の数値チェック（t を変数に書く）
   rigidity ID --f ... --g ... --h ...    既知解まわりの変形の次元（実数上）
   gen     [TEMPLATE] [-o FILE]           テンプレートから候補を生成（引数なしで一覧）
   scan    FILE [-p 5 7]                  生成した候補をまとめて finite にかけて順位付け
@@ -137,7 +137,7 @@ def main(argv=None):
     a.add_argument("--budget", type=int, default=200_000)
     for name in ("verify", "rigidity"):
         a = sub.add_parser(name); a.add_argument("id")
-        for u in ("f", "g", "h"):
+        for u in ("f", "g", "h", "i"):
             a.add_argument(f"--{u}")
         a.add_argument("--param", nargs="*", help="a=1.5 のように式中の定数を与える")
     a = sub.add_parser("gen"); a.add_argument("template", nargs="?"); a.add_argument("-o")

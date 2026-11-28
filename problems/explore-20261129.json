@@ -29,5 +29,96 @@
   "status": "conjecture",
   "notes": "L005 の右辺の和と積を入れ替えたもの。",
   "lemma": "C010-rplus-monomial.md"
+ },
+ {
+  "id": "Y1129a",
+  "eq": "f(x*y + g(x)) == x*h(y) + i(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h",
+   "i"
+  ],
+  "status": "open",
+  "notes": "L001 の Pexider 化（右辺の f を h に）。x = 1 で h を消せば L001 に帰着するはず。"
+ },
+ {
+  "id": "Y1129b",
+  "eq": "f(x*y + g(x)) == x**2*h(y) + i(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h",
+   "i"
+  ],
+  "status": "open",
+  "notes": "L006（m = x^2）の Pexider 化。x = 1 で L006 に帰着するはず。"
+ },
+ {
+  "id": "Y1129c",
+  "eq": "f(h(x*y) + g(x)) == y*f(x) + i(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h",
+   "i"
+  ],
+  "status": "open",
+  "notes": "L003 の内側の f を h に置き換えたもの。f(0) = 0 と全射は L003 と同じ。"
+ },
+ {
+  "id": "Y1129d",
+  "eq": "f(h(x)*f(y) + g(x)) == y*f(x) + i(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h",
+   "i"
+  ],
+  "status": "open",
+  "notes": "L002 の内側の f(x) を h に。対照: h(x) = x で E1128a になり、乗法的な対合の病的解を含むので強くないはず。"
+ },
+ {
+  "id": "Y1129e",
+  "eq": "f(i(x)*y + g(x)) == x*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h",
+   "i"
+  ],
+  "status": "open",
+  "notes": "L001 の拡大率を未知関数 i に。対照: 乗法的な全単射 M で f = M^{-1}, i = M が解（病的）なので強くないはず。"
+ },
+ {
+  "id": "Y1129f",
+  "eq": "f(x*y + g(x) + i(y)) == x*f(y) + h(x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h",
+   "i"
+  ],
+  "status": "open",
+  "notes": "L001 の内側に y の関数 i(y) を足したもの。i が定数に決まるはず。"
+ },
+ {
+  "id": "Y1129g",
+  "eq": "f(x*y + g(x)) == x*f(y) + h(x) + i(y) + 0*(1/x)",
+  "domain": "R",
+  "unknowns": [
+   "f",
+   "g",
+   "h",
+   "i"
+  ],
+  "status": "open",
+  "notes": "L001 の右辺に y の関数 i(y) を足したもの。x = 0 では i が定数とすぐ分かるので、0*(1/x) で x = 0 を外している。"
  }
 ]
