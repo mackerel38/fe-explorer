@@ -17,7 +17,7 @@
   "id": "X1129c",
   "eq": "f(x*x*y + g(x)) == x**4*f(y) + h(x)",
   "domain": "R",
-  "status": "proved",
+  "status": "reviewed",
   "notes": "L006 で拡大率を正の数 s = x^2 だけにしたもの（m(s) = s^2）。c の左右で係数の違う f(x) = a(x-c)^2 + b / d(x-c)^2 + b を予想。",
   "lemma": "L008-positive-scale.md"
  },

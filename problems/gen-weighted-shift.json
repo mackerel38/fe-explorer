@@ -132,7 +132,7 @@
    "g",
    "h"
   ],
-  "status": "proved",
+  "status": "reviewed",
   "notes": "template=weighted-shift",
   "lemma": "L008-positive-scale.md"
  },
