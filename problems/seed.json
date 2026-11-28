@@ -11,7 +11,7 @@
   "id": "P002",
   "eq": "f(f(x)*f(y) + g(x)) == y*f(x) + h(x)",
   "domain": "R",
-  "status": "proved",
+  "status": "reviewed",
   "lemma": "L002-ff-plus-g.md",
   "notes": "全単射 -> P001 に帰着。f = ±t + b。"
  },
@@ -27,7 +27,7 @@
   "id": "P004a",
   "eq": "f(2*f(x)*f(y) + g(x)) == 3*y*f(x) + h(x)",
   "domain": "R",
-  "status": "proved",
+  "status": "reviewed",
   "lemma": "L004-cd-general.md",
   "notes": "L004 の c=2, d=3 の例（d/c>0 なので a=±sqrt(3/2)。F_p では sqrt の有無で結果が変わる）。"
  },
@@ -35,7 +35,7 @@
   "id": "P004b",
   "eq": "f(f(x)*f(y) + g(x)) == -y*f(x) + h(x)",
   "domain": "R",
-  "status": "proved",
+  "status": "reviewed",
   "lemma": "L004-cd-general.md",
   "notes": "d/c<0 なので実数では f≡0 のみ。F_p (p≡1 mod 4) では sqrt(-1) があり解が出る＝有限モデルの限界の例。"
  },
