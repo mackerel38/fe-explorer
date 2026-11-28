@@ -1,4 +1,4 @@
-# K010 fgh 補題
+# K010 fgh lemma
 
 - 状態: known
 - 依存: なし
