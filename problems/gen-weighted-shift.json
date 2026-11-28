@@ -20,9 +20,9 @@
    "g",
    "h"
   ],
-  "status": "conjecture",
+  "status": "proved",
   "notes": "template=weighted-shift",
-  "lemma": "C006-weighted-shift-scale.md"
+  "lemma": "L006-weighted-shift-scale.md"
  },
  {
   "id": "G-weighted-shift-ee4596",
@@ -33,9 +33,9 @@
    "g",
    "h"
   ],
-  "status": "conjecture",
+  "status": "proved",
   "notes": "template=weighted-shift",
-  "lemma": "C006-weighted-shift-scale.md"
+  "lemma": "L006-weighted-shift-scale.md"
  },
  {
   "id": "G-weighted-shift-7503e2",
@@ -46,9 +46,9 @@
    "g",
    "h"
   ],
-  "status": "conjecture",
+  "status": "proved",
   "notes": "template=weighted-shift",
-  "lemma": "C006-weighted-shift-scale.md"
+  "lemma": "L006-weighted-shift-scale.md"
  },
  {
   "id": "G-weighted-shift-2b9b50",
@@ -59,9 +59,9 @@
    "g",
    "h"
   ],
-  "status": "conjecture",
+  "status": "proved",
   "notes": "template=weighted-shift",
-  "lemma": "C006-weighted-shift-scale.md"
+  "lemma": "L006-weighted-shift-scale.md"
  },
  {
   "id": "G-weighted-shift-4f0b02",
