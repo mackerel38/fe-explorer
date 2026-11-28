@@ -20,7 +20,7 @@
    "g",
    "h"
   ],
-  "status": "proved",
+  "status": "reviewed",
   "notes": "template=weighted-shift",
   "lemma": "L006-weighted-shift-scale.md"
  },
@@ -33,7 +33,7 @@
    "g",
    "h"
   ],
-  "status": "proved",
+  "status": "reviewed",
   "notes": "template=weighted-shift",
   "lemma": "L006-weighted-shift-scale.md"
  },
@@ -46,7 +46,7 @@
    "g",
    "h"
   ],
-  "status": "proved",
+  "status": "reviewed",
   "notes": "template=weighted-shift",
   "lemma": "L006-weighted-shift-scale.md"
  },
@@ -59,7 +59,7 @@
    "g",
    "h"
   ],
-  "status": "proved",
+  "status": "reviewed",
   "notes": "template=weighted-shift",
   "lemma": "L006-weighted-shift-scale.md"
  },

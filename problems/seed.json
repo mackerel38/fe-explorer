@@ -19,7 +19,7 @@
   "id": "P003",
   "eq": "f(f(x*y) + g(x)) == y*f(x) + h(x)",
   "domain": "R",
-  "status": "proved",
+  "status": "reviewed",
   "lemma": "L003-fxy-plus-g.md",
   "notes": "f(0)=0、全単射、平行移動の固定点論法で f = t。"
  },

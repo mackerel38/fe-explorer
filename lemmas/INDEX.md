@@ -6,10 +6,10 @@
 |---|---|---|---|---|---|
 | L001 | f(xy + g(x)) = x f(y) + h(x)（x ≠ 0） | f, g, h: ℝ → ℝ | f(x) = ax + b | reviewed | — |
 | L002 | f(f(x)f(y) + g(x)) = y f(x) + h(x) | f, g, h: ℝ → ℝ | f(x) = 0、f(x) = x + b、または f(x) = −x + b | proved | L004 |
-| L003 | f(f(xy) + g(x)) = y f(x) + h(x) | f, g, h: ℝ → ℝ | f(x) = 0 または f(x) = x | proved | — |
+| L003 | f(f(xy) + g(x)) = y f(x) + h(x) | f, g, h: ℝ → ℝ | f(x) = 0 または f(x) = x | reviewed | — |
 | L004 | f(c f(x)f(y) + g(x)) = d y f(x) + h(x)（c, d ≠ 0） | f, g, h: ℝ → ℝ | d/c > 0 なら f(x) = 0 または f(x) = ax + b（a² = d/c）。d/c < 0 なら f(x) = 0 | proved | L001 |
 | C005 | f(x + xy) = f(x) + g(x)h(y) | f, g, h: ℝ⁺ → ℝ⁺ | 予想: f(x) = ax^k + b | conjecture | — |
-| L006 | f(xy + g(x)) = m(x) f(y) + h(x)（x ≠ 0） | f, g, h: ℝ → ℝ、m: ℝ \ {0} → ℝ は m(xy) = m(x)m(y) | f(x) = a·m̄(x − c) + b（m̄ は m に m̄(0) = 0 を加えた関数） | proved | K007 |
+| L006 | f(xy + g(x)) = m(x) f(y) + h(x)（x ≠ 0） | f, g, h: ℝ → ℝ、m: ℝ \ {0} → ℝ は m(xy) = m(x)m(y) | f(x) = a·m̄(x − c) + b（m̄ は m に m̄(0) = 0 を加えた関数） | reviewed | K007 |
 | C007 | f(x + y g(x)) = f(x) + h(y) | f, g, h: ℝ⁺ → ℝ⁺ | 予想: f(x) = ax + b または f(x) = a log(x + s) + b | conjecture | — |
 
 ## 既知の補題
