@@ -1,0 +1,3 @@
+# python -m fe finite E1128a -p 13 --budget 5000000
+# status=ok seconds=741.8
+{"id": "E1128a", "p": 13, "complete": false, "verdict": "budget-exceeded", "n_target": 0, "classes": {}, "exotic_examples": [], "nodes": 1000000001, "method": "fast", "seconds": 741.67}
