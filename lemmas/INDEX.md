@@ -3,11 +3,11 @@
 | ID | 方程式 | 定義域 | 結論 | 状態 | 依存 |
 |---|---|---|---|---|---|
 | L001 | f(xy + g(x)) = x f(y) + h(x) | ℝ | f アフィン | proved | — |
-| L002 | f(f(x)f(y) + g(x)) = y f(x) + h(x) | ℝ | f ≡ 0 か ±t + b | proved | L001（L004 の特殊形） |
-| L003 | f(f(xy) + g(x)) = y f(x) + h(x) | ℝ | f ≡ 0 か t | proved | — |
+| L002 | f(f(x)f(y) + g(x)) = y f(x) + h(x) | ℝ | f ≡ 0 か f(x) = ±x + b | proved | L001（L004 の特殊形） |
+| L003 | f(f(xy) + g(x)) = y f(x) + h(x) | ℝ | f ≡ 0 か f(x) = x | proved | — |
 | L004 | f(c f(x)f(y) + g(x)) = d y f(x) + h(x) | ℝ | a² = d/c のアフィン、または 0 | proved | L001 |
 | C005 | f(x + xy) = f(x) + g(x)h(y) | ℝ⁺→ℝ⁺ | 予想: a t^k + b | conjecture | — |
-| L006 | f(xy + g(x)) = m(x) f(y) + h(x)（m は固定、乗法的、m ≠ id） | ℝ | f = a·m̄(t − t₀) + b（例: a(t−t₀)²、1/(t−t₀) で t₀ では b）。f が定数でなければ g = t₀(1−x) | proved | なし（L001 と同じ方法。④は K005 と同じ議論） |
+| L006 | f(xy + g(x)) = m(x) f(y) + h(x)（m は固定、乗法的、m ≠ id） | ℝ | f(x) = a·m̄(x − c) + b（例: a(x − c)² + b、a/(x − c) + b（x = c では b））。f が定数でなければ g(x) = c(1 − x) | proved | なし（L001 と同じ方法。④は K005 と同じ議論） |
 | C007 | f(x + y g(x)) = f(x) + h(y) | ℝ⁺→ℝ⁺ | 予想: at + b か a log(t + s) + b | conjecture | — |
 
 ## 既知の補題
