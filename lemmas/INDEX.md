@@ -16,7 +16,7 @@
 | L010 | f(x + xy) = f(x)h(y) + g(x) | f, g, h: ℝ⁺ → ℝ⁺ | f(x) = ax^b、g(x) = acx^b、h(x) = (1 + x)^b − c（a > 0、b ≥ 0、0 < c ≤ 1、b = 0 なら c < 1） | reviewed | — |
 | L011 | f(xy + g(x)) = m(x) h(y) + i(x)（x ≠ 0） | f, g, h, i: ℝ → ℝ、m: ℝ \ {0} → ℝ は m(xy) = m(x)m(y)（恒等的に 0 でない） | f(x) = a·m̄(x − c) + b、h(x) = a·m̄(x − d) + e。m が恒等写像でなければ i(x) = b − e·m(x)、さらに f が定数でなければ g(x) = c − dx | reviewed | L006 |
 | C012 | f(h(xy) + g(x)) = y f(x) + i(x) | f, g, h, i: ℝ → ℝ | 予想: f(x) = 0、i(x) = 0、または f(x) = ax、h(x) = x + b、i(x) = a g(x) + ab | conjecture | — |
-| C013 | f(x + y) + f(xy) = f(x) + f(y) + f(x)f(y) | f: ℝ → ℝ | 予想: f(x) = 0 または f(x) = x | conjecture | — |
+| L013 | f(x + y) + f(xy) = f(x) + f(y) + f(x)f(y) | f: ℝ → ℝ | f(x) = 0 または f(x) = x | proved | K007 |
 | C014 | f(x + f(y)) = f(x) + y | f: ℝ⁺ → ℝ⁺ | 予想: f(x) = x | conjecture | — |
 | C015 | f(x f(y) + g(x)) = xy + h(x) | f, g, h: ℝ → ℝ | 予想: f(x) = ax + b、h(x) = abx + a g(x) + b（a = ±1） | conjecture | — |
 
@@ -50,7 +50,7 @@ L005 ～ L009（L005 の加法版。「F(u + v) = F(u) + G(u)H(v)、u ∈ I」�
 L005 ～ L010（右辺の和と積を入れ替えた対。ax^b + c ↔ 単項式 ax^b）
 L006 ← L011（Pexider 版。x = 1 で h を消して L006 に帰着）
 L003 ～ C012（内側の f を h に置き換えたもの）
-K007 ～ C013（加法性と乗法性を1本の式にしたもの）
+K007 ← L013（1本の式から加法性と乗法性を取り出して帰着）
 K010 ← C014（g = f、h = 恒等写像の場合）
 L001 ← C015（全単射にして帰着する見込み。L004 と同じ型）
 ```

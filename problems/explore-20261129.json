@@ -218,8 +218,8 @@
   "unknowns": [
    "f"
   ],
-  "status": "conjecture",
+  "status": "proved",
   "notes": "環準同型（K007）を1本の式にしたもの。f(x) = 0 か x を予想。",
-  "lemma": "C013-ring-hom-single.md"
+  "lemma": "L013-ring-hom-single.md"
  }
 ]
