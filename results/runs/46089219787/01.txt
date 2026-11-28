@@ -1,0 +1,3 @@
+# python -m fe finite G-weighted-shift-9d58fe -p 11 --budget 100000000
+# status=ok seconds=524.1
+{"id": "G-weighted-shift-9d58fe", "p": 11, "complete": true, "verdict": "rigid-power", "n_target": 1221, "classes": {"constant": 11, "shifted-power(k=2)": 1100, "power-affine(k=2)": 110}, "exotic_examples": [], "nodes": 1037054942, "method": "fast", "seconds": 523.96}

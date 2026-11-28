@@ -1,0 +1,3 @@
+# python -m fe finite E1128a -p 11 --budget 100000000
+# status=ok seconds=2998.9
+{"id": "E1128a", "p": 11, "complete": true, "verdict": "rigid-power", "n_target": 3, "classes": {"constant": 1, "affine": 1, "power-affine(k=9)": 1}, "exotic_examples": [], "nodes": 5538129454, "method": "fast", "seconds": 2998.8}

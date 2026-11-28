@@ -1,0 +1,2 @@
+# python -m fe finite E1128a -p 13 --budget 100000000
+# status=timeout(340min) seconds=20400.0
