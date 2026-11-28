@@ -25,6 +25,7 @@
 | K007 | f(x + y) = f(x) + f(y)、f(xy) = f(x) f(y) | f: ℝ → ℝ | f(x) = 0 または f(x) = x | known | K001 |
 | K008 | f(x + y) + f(x − y) = 2f(x) + 2f(y) | f: ℝ → ℝ | f(x) = B(x, x)（B は対称で各変数について加法的）。連続なら f(x) = cx² | known | K001 |
 | K009 | f(x + y) + f(x − y) = 2f(x) f(y) | f: ℝ → ℝ（連続） | f(x) = 0、f(x) = cos(ax)、または f(x) = cosh(ax) | known | — |
+| K010 | f(g(x) + y) = h(x) + f(y) | f, g, h: ℝ⁺ → ℝ⁺ | g(x) = c h(x)（c > 0 は定数） | known | — |
 
 ## 帰着の地図
 
